@@ -8,11 +8,11 @@
 
 Read:
 1. [AGENTS.md](../AGENTS.md)
-2. [Creative bible v0.2](creative-bible.md)
-3. [Decision register GIL-D01–GIL-D20](decision-register.md)
+2. [Creative bible v0.3](creative-bible.md)
+3. [Decision register GIL-D01–GIL-D22](decision-register.md)
 4. [Initial concept](concept.md) (archival context only)
 5. [Creator's note](creator-note.md) (owner-approved public motivations)
-6. [Prelude plan](preproduction/prelude-plan.md), [original Enkidu packet](preproduction/gil-p01-review-packet.md) (later candidate), [source inventory](preproduction/source-inventory.md) and [historical/visual research](preproduction/historical-visual-research.md) (initial planning; audit and refine rather than duplicate)
+6. [Prelude plan](preproduction/prelude-plan.md), [original Enkidu packet](preproduction/gil-p01-review-packet.md) (later candidate), [source inventory](preproduction/source-inventory.md) and [historical/visual research](preproduction/historical-visual-research.md), and [studies 01–03](preproduction/studies-01-03.md) (initial planning; audit and refine rather than duplicate)
 
 The creative bible and decision register supersede preliminary choices in the initial concept. Do not repeat already settled design decisions unless new evidence materially changes the issue; surface any proposed changes to the owner.
 
@@ -31,7 +31,7 @@ docs/antigravity-preproduction.md in full.
 Review the existing initial planning artifacts in
 docs/preproduction/ and the creator's note. Audit,
 refine and verify the GIL-P01 planning proposal in
-accordance with the brief. Work from GIL-D01–D20, with the prelude first;
+accordance with the brief. Work from GIL-D01–D22, with the prelude first;
 retain the earlier Enkidu proposal for later study.
 Explain open questions.
 
@@ -95,7 +95,7 @@ Take the ancient accounts' extraordinary world on its own terms inside the adapt
 
 Propose competing original visual directions suitable for the bounded pilot. Explain how they relate to the source, scribe, historical context and emotional content, and what remains consistent across the collection.
 
-Explore, as useful, period-informed geometric or relief-like visual vocabulary, painterly expression, monumental scale through perspective, graphic linework, varied panel rhythms and combined approaches. Do not lock in one style without review. Preserve textual character descriptions and recognizable identities. Permit standouts only for useful narrative reasons.
+Explore, as useful, period-informed geometric or relief-like visual vocabulary, painterly expression, monumental scale through perspective, graphic linework, varied panel rhythms and combined approaches. Do not lock in one style without review. Preserve textual character descriptions and recognizable identities. Apply D22: distinguish physical dimensions from divine manifestations and expressive scale, maintain source-linked continuity for characters who appear and their environments, and avoid unsupported embodiment of primordial deities. The visual diminution hypothesis is an internal interpretive option only; do not create a new origin narrative, uniform height hierarchy or a page count obligation. Permit standouts only for useful narrative reasons.
 
 Use dated archaeological and artistic references; record provenance and usage rights. Avoid copies of existing adaptations or impersonation of an artist's distinctive style. If a human artist participates, work only within agreed scope and explicit permission for use of their art as AI reference. Plan transparent human/AI attribution.
 
@@ -138,4 +138,4 @@ Completion does not authorize an entire tablet or the entire collection. Return 
 
 ## Status
 
-Design workshop closed; the GIL-D20 amendment is approved. The first planning sequence is redirected to the King List prelude. The original ChatGPT Enkidu packet is preserved for later consideration; a revised opening-prelude review packet is not yet prepared. No Antigravity run, source clearance, manuscript, commissioned artwork, production assets or academic review has taken place. Stop at the review gate; audit/refine the plan if directed, and do not execute the pilot until explicitly approved.
+Design workshop closed; GIL-D20–GIL-D22 are approved. The first planning sequence is redirected to the King List prelude. The original ChatGPT Enkidu packet is preserved for later consideration; a revised opening-prelude review packet is not yet prepared. No Antigravity run, source clearance, manuscript, commissioned artwork, production assets or academic review has taken place. Stop at the review gate; audit/refine the plan if directed, and do not execute the pilot until explicitly approved.
