@@ -1,169 +1,133 @@
-# Antigravity preproduction brief — deferred draft
+# Antigravity — GIL-P01 preproduction and proof-of-concept brief
 
-**Status:** Draft for future owner review. **DO NOT EXECUTE.** This is an archival prompt, not an active assignment. Begin only after the owner explicitly authorizes a workshop or preproduction phase.
+**Project:** Gilgamesh and Enkidu | Mixt Media Studio  
+**Status:** Prepared following design workshop; **deferred, not an active assignment.**  
+**Activation:** The owner must explicitly authorize GIL-P01 planning. Only a separate approval of the pilot scope and source use authorizes production of the short illustrated sequence. No full-collection work, external outreach, agreements, purchases or publication are authorized.
+
+## Governing materials
+
+Read:
+1. [AGENTS.md](../AGENTS.md)
+2. [Creative bible v0.1](creative-bible.md)
+3. [Decision register GIL-D01–GIL-D19](decision-register.md)
+4. [Initial concept](concept.md) (archival context only)
+
+The creative bible and decision register supersede preliminary choices in the initial concept. Do not repeat already settled design decisions unless new evidence materially changes the issue; surface any proposed changes to the owner.
+
+## Copyable activation prompt — use only when ready
 
 ```text
 MIXT MEDIA STUDIO
-PROJECT: GILGAMESH AND ENKIDU
-ASSIGNMENT: PREPRODUCTION ONLY (AFTER OWNER AUTHORIZATION)
+GILGAMESH AND ENKIDU
+GIL-P01 — PREPRODUCTION PLANNING
 
-ROLE
+I authorize the planning phase of GIL-P01 only.
+Read AGENTS.md, docs/creative-bible.md,
+docs/decision-register.md and
+docs/antigravity-preproduction.md in full.
 
-Act as a multidisciplinary graphic novel preproduction
-team: literary editing, historical research, Assyriological
-research assistance, scripting, art direction, visual
-development, production design, rights and references,
-and editorial quality assurance.
+Prepare the GIL-P01 planning artifacts described
+in the preproduction brief. Work from the approved
+nineteen decisions, and explain open questions.
 
-Read docs/concept.md. Distinguish owner-established
-requirements from preliminary recommendations and
-unresolved decisions. Do not treat this archived prompt
-as authorization to begin work.
+My objective is to learn the epic through making
+a faithful, historically grounded graphic novel.
+I have not read the entire epic. Help me discover
+it; provide context and flag major spoilers before
+discussion.
 
-MISSION
+Propose a small proof-of-concept sequence, not an
+entire tablet. Identify the passage, source and
+translation approach, rights status, scribe framing,
+historical evidence, visual direction, and
+contextual annotation strategy.
 
-Develop a complete, historically grounded graphic novel
-adaptation of the Epic of Gilgamesh, emphasizing the
-friendship between Gilgamesh and Enkidu and the
-consequences of loss without altering the source
-narrative to manufacture that emphasis.
+Use a reviewable plan. Do not begin finished
+illustrations, a full manuscript or unrelated
+creative work without my approval. Do not invent
+missing ancient text or represent conjecture as fact.
 
-Make the ancient world accessible without making it modern.
-
-1. TEXTUAL FOUNDATION
-
-Inventory all twelve tablets in the Standard Babylonian
-tradition. Map recoverable passages, textual variants,
-lacunae and uncertain readings. Evaluate appropriate
-editions and translations, and record publication rights.
-
-Preserve chronology, poetic devices, repetitions,
-dialogue, ambiguity, dreams, religious worldview,
-and philosophical themes. Do not retrofit the story to
-a modern three-act structure or hero's journey.
-Preserve Tablet XII's distinctive relationship to the
-preceding narrative. Do not invent missing ancient text,
-merge separate ancient sources without disclosure, or
-reproduce protected editions without permission.
-
-Separate ancient source, translation, interpretation,
-visual reconstruction, conjecture, and supplementary
-editorial content.
-
-2. RELATED ANCIENT TEXTS
-
-Investigate the Sumerian King List, its divine kingship
-framework, Flood tradition and dynasties of Uruk.
-Prepare options for a prologue, companion material
-and/or epilogue that preserve source distinctions.
-Investigate the earlier Sumerian Gilgamesh poems as
-related material; do not silently merge them into the epic.
-
-3. HISTORICAL RESEARCH
-
-Distinguish the likely early third-millennium BCE
-setting of the legendary events from the later periods
-of textual composition, redaction and transmission.
-Research architecture, clothing, hairstyles, jewelry,
-food, tools, transportation, trade, agricultural and
-natural landscapes, religion, iconography, writing,
-politics, social organization and funerary practices.
-Build a dated, cited evidence register.
-
-For every significant design classify:
-ATTESTED / RECONSTRUCTED / SPECULATIVE / MYTHOLOGICAL.
-
-Do not substitute generic ancient fantasy or
-anachronistic imagery for evidence. Clearly communicate
-uncertainty and distinguish supernatural interpretations
-from archaeological reconstructions.
-
-4. EDITORIAL EXPERIENCE
-
-Compare three approaches:
-A. Modern reader with explanations.
-B. Immersive ancient-world witness.
-C. Immersive narrative plus separate contextual notes.
-
-C is a preliminary recommendation only. Propose
-tablet-level notes, maps, glossaries, historical essays,
-archaeological references, and textual commentary.
-Keep emotional and dramatic scenes immersive.
-Bring decisions to the owner rather than silently
-resolving them.
-
-5. ART DIRECTION
-
-Develop at least four proposed original visual directions:
-- Monumental archaeological realism.
-- Stylized art informed by Mesopotamian reliefs and seals.
-- Painterly mythological expressionism.
-- A hybrid literary graphic novel style.
-
-Preserve consistent character, costume, architecture
-and material-culture designs while exploring variation
-for different episodes, dreams and supernatural scenes.
-Use scale, perspective, page composition, color,
-negative space and panel structure to convey magnitude.
-Make room for silence, tenderness, humor, ordinary life
-and grief alongside spectacle.
-
-Do not imitate an existing graphic novel, artist, or
-unauthorized copyrighted visual asset.
-
-6. PRODUCTION SYSTEM
-
-Plan a reproducible process with stable source, scene,
-page and panel IDs, editable text and lettering separate
-from illustrations, and source-to-panel traceability.
-Maintain registers for sources/rights, textual coverage,
-historical evidence, editorial decisions, visual
-continuity, character and environment bibles, page
-manifests, artwork provenance, reviews and corrections.
-
-Prepare for print and digital publication and
-accessible reading formats. Do not preselect page count;
-first assess the complete textual scope.
-
-Propose a short pilot covering distinct challenges:
-Uruk panorama, Gilgamesh and Enkidu's confrontation,
-Humbaba, mourning Enkidu, and the Flood.
-
-7. REVIEW
-
-Define independent editorial checks for completeness,
-translation fidelity, historical evidence, continuity,
-character consistency, artistic quality, visual
-storytelling, readability, and rights/attribution.
-
-Require approval before major creative decisions,
-illustration production, or publication commitments.
-
-DELIVERABLES
-
-1. Project charter.
-2. Textual source and translation assessment.
-3. Preliminary rights assessment.
-4. Historical research framework.
-5. Tablet-by-tablet narrative inventory.
-6. Editorial approach comparison.
-7. King List integration proposal.
-8. Four visual direction proposals.
-9. Reproducible production workflow and repository plan.
-10. Pilot edition proposal (planning only).
-11. Structured unresolved decisions for the owner.
-
-Stop after the preproduction proposal. Do not begin
-full manuscript generation, illustration production,
-licensing arrangements, external outreach or publication.
-
-The objective is an enduring literary and visual work,
-not rapid bulk generation.
+Stop at the owner review gate. Show the proposed
+pilot scope, evidence, outstanding decisions,
+deliverables and limitations. No execution,
+licensing, contracts, expenditure, outreach or
+publication beyond this authorized planning scope.
 ```
 
-## Activation rules
+## GIL-P01 planning deliverables
 
-- The repository currently captures an idea; all downstream work is deferred.
-- The owner must explicitly authorize an editorial workshop or preproduction.
-- The eventual workshop may amend or replace this prompt.
-- Do not add deadlines, assign production work, or interpret this file as a standing instruction.
+The initial purpose is to make an informed small-scale pilot possible, not to finish the entire research corpus or production bible in one pass. Organize reviewable Markdown artifacts and reference manifests in a proposed minimal structure. Do not incur costs, contact collaborators, or select providers beyond the owner's authorization.
+
+### 1. Source and rights inventory
+
+Identify the twelve-tablet Standard Babylonian epic, five earlier Sumerian compositions and relevant Sumerian King List witnesses. Prepare a source inventory and a preliminary coverage map that accounts for lesser-known episodes. Identify major variant or fragment material for future expansion without forcing it into the initial narrative.
+
+For each meaningful source, note language, recension, manuscript/line references as applicable, edition, translation, provenance, degree of preservation, available rights/licensing evidence and URLs. Distinguish source discovery from approved usage. Flag older translation limitations and contemporary translation rights. Propose an appropriate source anchor and transparent synthesis method; preserve differences and track passage-level choices. No automatic selection of a final edition. Avoid substantial reproduction of protected translations without specific authority.
+
+### 2. Reader-oriented editorial plan
+
+Define how the graphic adaptation preserves source wording and storytelling without unnecessary modernization:
+- The immortalizing ambitions, friendship, Enkidu's own identity, grief and other themes should arise from the ancient material.
+- Preserve poetic devices, repetitions, lesser-known incidents and unusual discontinuities.
+- Plan meaningful annotation as comics: contextual panels, illustrated interludes, companion/back-of-tablet pieces.
+- Identify appropriate textual gaps and ways to make missing material visible.
+- Treat difficult material faithfully with tasteful representation and selective intensity.
+
+Design the process for an owner discovering the epic, with context and spoiler-aware review.
+
+### 3. Historical and scribal research
+
+Investigate Early Dynastic material culture separately from later periods of composition and transmission. Produce a targeted date/place/evidence matrix for the candidate pilot, including archaeological grounding for characters, setting, dress, tools, script and scribal practice.
+
+Propose plausible scribal framing in one or more historically appropriate circumstances. Consider evidence of literacy, education, patronage, commissioning, preservation, institutional pressures, political uses of historical material, and transmission of earlier stories. Identify attested people and facts versus invented/composite scribes, private motivations, dialogue and situations. Do not claim an individual scribe worked under duress unless supported. Let character stories vary in tone and personality according to evidence and appropriate imaginative context.
+
+Take the ancient accounts' extraordinary world on its own terms inside the adaptation. Maintain a distinction between an ancient textual claim, independent historical corroboration, visual reconstruction and conjecture in companion notes. Research is a foundation for expressive art, not a mandate for photorealism.
+
+### 4. Visual development proposals
+
+Propose competing original visual directions suitable for the bounded pilot. Explain how they relate to the source, scribe, historical context and emotional content, and what remains consistent across the collection.
+
+Explore, as useful, period-informed geometric or relief-like visual vocabulary, painterly expression, monumental scale through perspective, graphic linework, varied panel rhythms and combined approaches. Do not lock in one style without review. Preserve textual character descriptions and recognizable identities. Permit standouts only for useful narrative reasons.
+
+Use dated archaeological and artistic references; record provenance and usage rights. Avoid copies of existing adaptations or impersonation of an artist's distinctive style. If a human artist participates, work only within agreed scope and explicit permission for use of their art as AI reference. Plan transparent human/AI attribution.
+
+For this planning gate, propose visual references, thumbnails/storyboard descriptions and experiments for later approval, not finished generated illustration assets. Use existing permitted references rather than unapproved commissions or external outreach.
+
+### 5. Pilot proposal
+
+Select two or three candidate short source sequences and recommend one, without presuming the owner has read them. Explain the choice with necessary context and flag spoilers. The preferred pilot should demonstrate authentic sequential storytelling, character/source fidelity, the scribe frame, historically grounded interpretation and meaningful annotation. Use visible gaps if relevant, not as a forced device.
+
+Six to ten pages was an illustrative workshop suggestion; propose a realistic bounded length with rationale. Do not create an entire tablet. Design the pilot as a modular unit and a valid test of the larger collection's visual grammar.
+
+Deliver a proposed script/storyboard plan with passage identifiers, estimated page/panel count, rationale for adaptation choices, evidence/uncertainty classifications, rights checks, and pilot acceptance criteria. Leave actual finished pages and illustration generation for the next approval gate.
+
+### 6. Production and review plan
+
+Propose a simple repeatable study-to-creation workflow. Map source-to-scene/page/panel identifiers; separate editable lettering, illustration and layout; include artwork and rights provenance, continuity checks, asset conventions and review/correction history.
+
+Design checkpoints for the owner, artistic collaborators and possible independent Assyriological/historical review, without assuming involvement or endorsements. State what evidence was actually checked, what is uncertain, and what requires further expertise. Do not treat review of AI-generated content as equivalent to scholarly verification.
+
+No commerce or launch requirement. Preserve possible future print/digital publication without committing to it.
+
+## Required owner review packet
+
+1. Preliminary source, witness and rights inventory with coverage plan.
+2. Short historical and scribal context assessment for each candidate pilot.
+3. Recommended pilot sequence, source approach, appropriate reader introduction and spoiler notes.
+4. Distinct visual direction options and historical reference guide.
+5. Proposed framing and companion material, including how fact and invention are distinguished.
+6. Proposed source-to-page/panel map and bounded production workflow.
+7. Review criteria and initial rights/provenance checks.
+8. Explicit unresolved decisions, estimated scope and limitations.
+
+Stop here. The owner will choose whether to proceed and approve the actual pilot source approach, framing, visual direction, scope and asset use. Do not assume permission to publish or generate art.
+
+## Future proof-of-concept execution — separate authorization only
+
+Once the pilot planning packet is approved and source use is appropriate, execute only the approved short sequence. Keep text and art editable, maintain source/evidence and attribution records, produce readable sequential pages and companion material, and review against the creative bible.
+
+Completion does not authorize an entire tablet or the entire collection. Return to the owner with a verified result, review findings and choices for revision or expansion.
+
+## Status
+
+Design workshop closed. No Antigravity run, source clearance, manuscript, commissioned artwork, production assets or academic review has taken place. This brief is ready for owner activation when desired.
