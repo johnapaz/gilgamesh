@@ -3,7 +3,7 @@
 **Mixt Media Studio | Editorial foundation**  
 **Workshop closed:** 2026-12-29  
 **Authority:** Approved design directions in [GIL-D01–GIL-D19](decision-register.md). This document integrates them. The [initial concept](concept.md) remains an archival record.  
-**Status:** Design foundation established; preproduction and production not authorized to begin.
+**Status:** Design foundation established; owner authorized GIL-P01 planning on 2026-12-29. [Initial planning review packet](preproduction/gil-p01-review-packet.md) prepared; pilot execution remains unauthorized.
 
 ## 1. The work
 
@@ -13,7 +13,7 @@ A complete, historically grounded, visually distinctive collection of sequential
 
 > Make the ancient world accessible without making it modern.
 
-The project is literature, visual art, historical inquiry, and a way for its creator to learn the ancient texts more deeply. Its audience ranges from curious, ambitious school-age readers to scholars. It should be exciting enough to inspire an unfamiliar reader and rigorous enough to reward an informed one. Its goal is not novelty for novelty's sake, commercial differentiation, or fast bulk generation.
+The project is literature, visual art, historical inquiry, and a way for its creator to learn the ancient texts more deeply. Its personal origin in the creator's friendship with Mark, grief, and return to creative work is part of the project record; see the owner-authorized [creator's note](creator-note.md). Its audience ranges from curious, ambitious school-age readers to scholars. It should be exciting enough to inspire an unfamiliar reader and rigorous enough to reward an informed one. Its goal is not novelty for novelty's sake, commercial differentiation, or fast bulk generation.
 
 ### Non-negotiables
 
@@ -193,7 +193,7 @@ Each tablet and independent story is a modular creative unit with its own contex
 
 **Approved scope:** establish a preliminary research foundation and prepare a small illustrated sequence testing the concept, rather than produce a complete tablet or all art at once.
 
-**First gate — owner authorizes preproduction:** inventory sources and rights, identify and compare candidate passages, research historical and scribal contexts, propose a bounded sequence, style alternatives and storyboard-level plan, and present open choices. Do not begin artwork production simply because this document exists.
+**First gate — owner authorized preproduction planning (2026-12-29; initial packet prepared):** inventory sources and rights, identify and compare candidate passages, research historical and scribal contexts, propose a bounded sequence, style alternatives and storyboard-level plan, and present open choices. Do not begin artwork production simply because this document exists.
 
 **Second gate — owner approves pilot brief and source use:** Produce only the approved short sequence. Approximately six to ten pages was suggested during the workshop but is not a fixed requirement. Scope follows the chosen passage. A strong candidate should test:
 - A source-faithful sequential story with compelling reading order.
@@ -205,7 +205,7 @@ Each tablet and independent story is a modular creative unit with its own contex
 - A restrained treatment of mature content if the selected passage warrants it.
 - Continuity and an art-production method that accommodates possible human collaboration.
 
-Do not artificially force every thematic test into the same passage. Earlier suggestions of scenes spanning Uruk, Humbaba, mourning and the Flood remain candidates for later visual tests, not the approved first story. No passage, artist, setting, style or final page count has been chosen.
+Do not artificially force every thematic test into the same passage. Earlier suggestions of scenes spanning Uruk, Humbaba, mourning and the Flood remain candidates for later visual tests, not the approved first story. No passage, artist, setting, style or final page count has been approved. The preliminary packet recommends a bounded sequence in SB-I 93–114, a fictional scribal frame and an adjustable eight-page map for review.
 
 **Third gate — review:** assess fidelity, reading experience, historical context, art, scribe frame, workflow viability and rights/provenance. Decide whether to revise or expand. Do not automatically authorize a tablet or complete collection.
 
@@ -230,9 +230,9 @@ Review for recoverable textual coverage, fidelity, clarity of composites, histor
 - Exact typography, style directions, character appearance, art models, and collaborator participation.
 - Which sequence constitutes the first pilot, final page count, budget, tools, delivery format and schedule.
 - Whether to engage experts formally; whether any public or commercial publication is desirable.
-- Dedication or other personal framing; reserved to the owner.
+- Formal dedication and further personal framing; reserved to the owner. The creator's origin note involving Mark is explicitly authorized and included separately.
 
-The workshop closeout does not activate the Antigravity brief, authorize art generation or distribution, establish a cost or deadline, or claim permissions.
+The workshop closeout itself did not activate production. The later explicit owner authorization permits GIL-P01 planning only; no art generation or distribution, cost or deadline, or rights permissions are implied. No Antigravity session has run.
 
 ## Initial scholarly research leads (not cleared source text)
 
