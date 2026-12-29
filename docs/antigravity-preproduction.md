@@ -1,18 +1,18 @@
 # Antigravity — GIL-P01 preproduction and proof-of-concept brief
 
 **Project:** Gilgamesh and Enkidu | Mixt Media Studio  
-**Status:** GIL-P01 planning authorized 2026-12-29; preliminary [owner review packet](preproduction/gil-p01-review-packet.md) prepared in ChatGPT. Antigravity itself has not run; pilot execution remains unauthorized.  
+**Status:** GIL-P01 planning authorized 2026-12-29; GIL-D20 redirects GIL-P01 to the [opening prelude](preproduction/prelude-plan.md). The [prior Enkidu packet](preproduction/gil-p01-review-packet.md) was prepared in ChatGPT and remains a later candidate. Antigravity itself has not run; pilot execution remains unauthorized.  
 **Activation:** The owner authorized GIL-P01 planning in the project conversation. Only a separate approval of the pilot scope and source use authorizes production of the short illustrated sequence. No full-collection work, external outreach, agreements, purchases or publication are authorized.
 
 ## Governing materials
 
 Read:
 1. [AGENTS.md](../AGENTS.md)
-2. [Creative bible v0.1](creative-bible.md)
-3. [Decision register GIL-D01–GIL-D19](decision-register.md)
+2. [Creative bible v0.2](creative-bible.md)
+3. [Decision register GIL-D01–GIL-D20](decision-register.md)
 4. [Initial concept](concept.md) (archival context only)
 5. [Creator's note](creator-note.md) (owner-approved public motivations)
-6. [GIL-P01 review packet](preproduction/gil-p01-review-packet.md), [source inventory](preproduction/source-inventory.md) and [historical/visual research](preproduction/historical-visual-research.md) (initial planning; audit and refine rather than duplicate)
+6. [Prelude plan](preproduction/prelude-plan.md), [original Enkidu packet](preproduction/gil-p01-review-packet.md) (later candidate), [source inventory](preproduction/source-inventory.md) and [historical/visual research](preproduction/historical-visual-research.md) (initial planning; audit and refine rather than duplicate)
 
 The creative bible and decision register supersede preliminary choices in the initial concept. Do not repeat already settled design decisions unless new evidence materially changes the issue; surface any proposed changes to the owner.
 
@@ -31,8 +31,9 @@ docs/antigravity-preproduction.md in full.
 Review the existing initial planning artifacts in
 docs/preproduction/ and the creator's note. Audit,
 refine and verify the GIL-P01 planning proposal in
-accordance with the brief. Work from the approved
-nineteen decisions, and explain open questions.
+accordance with the brief. Work from GIL-D01–D20, with the prelude first;
+retain the earlier Enkidu proposal for later study.
+Explain open questions.
 
 My objective is to learn the epic through making
 a faithful, historically grounded graphic novel.
@@ -40,8 +41,11 @@ I have not read the entire epic. Help me discover
 it; provide context and flag major spoilers before
 discussion.
 
-Propose a small proof-of-concept sequence, not an
-entire tablet. Identify the passage, source and
+Study and compare the King List first; investigate
+its scribal and political contexts and relevant Uruk
+and origin traditions without conflating witnesses.
+Propose a bounded opening-prelude proof of concept,
+not the whole prelude or an entire tablet. Identify the passage, source and
 translation approach, rights status, scribe framing,
 historical evidence, visual direction, and
 contextual annotation strategy.
@@ -64,7 +68,7 @@ The initial purpose is to make an informed small-scale pilot possible, not to fi
 
 ### 1. Source and rights inventory
 
-Identify the twelve-tablet Standard Babylonian epic, five earlier Sumerian compositions and relevant Sumerian King List witnesses. Prepare a source inventory and a preliminary coverage map that accounts for lesser-known episodes. Identify major variant or fragment material for future expansion without forcing it into the initial narrative.
+Prioritize relevant Sumerian King List witnesses, their variants and political contexts; retain the twelve-tablet Standard Babylonian epic and five earlier Sumerian compositions in the corpus inventory. Identify selected related literature for possible contextual use (Enmerkar, Lugalbanda, laments and origin traditions) without silently importing it into the epic or promising full adaptations. Prepare a source inventory and a preliminary coverage map that accounts for lesser-known episodes. Identify major variant or fragment material for future expansion without forcing it into the initial narrative.
 
 For each meaningful source, note language, recension, manuscript/line references as applicable, edition, translation, provenance, degree of preservation, available rights/licensing evidence and URLs. Distinguish source discovery from approved usage. Flag older translation limitations and contemporary translation rights. Propose an appropriate source anchor and transparent synthesis method; preserve differences and track passage-level choices. No automatic selection of a final edition. Avoid substantial reproduction of protected translations without specific authority.
 
@@ -99,7 +103,7 @@ For this planning gate, propose visual references, thumbnails/storyboard descrip
 
 ### 5. Pilot proposal
 
-Select two or three candidate short source sequences and recommend one, without presuming the owner has read them. Explain the choice with necessary context and flag spoilers. The preferred pilot should demonstrate authentic sequential storytelling, character/source fidelity, the scribe frame, historically grounded interpretation and meaningful annotation. Use visible gaps if relevant, not as a forced device.
+After King List study and a prelude outline, select two or three candidate short opening-prelude sequences and recommend one, without presuming the owner has read them. Test the shift between a human scribe and monumental inherited time. Do not select the prior Enkidu excerpt for the first pilot. Explain the choice with necessary context and flag spoilers. The preferred pilot should demonstrate authentic sequential storytelling, character/source fidelity, the scribe frame, historically grounded interpretation and meaningful annotation. Use visible gaps if relevant, not as a forced device.
 
 Six to ten pages was an illustrative workshop suggestion; propose a realistic bounded length with rationale. Do not create an entire tablet. Design the pilot as a modular unit and a valid test of the larger collection's visual grammar.
 
@@ -134,4 +138,4 @@ Completion does not authorize an entire tablet or the entire collection. Return 
 
 ## Status
 
-Design workshop closed. The owner authorized planning and the initial ChatGPT planning review packet is prepared. No Antigravity run, source clearance, manuscript, commissioned artwork, production assets or academic review has taken place. Stop at the review gate; audit/refine the plan if directed, and do not execute the pilot until explicitly approved.
+Design workshop closed; the GIL-D20 amendment is approved. The first planning sequence is redirected to the King List prelude. The original ChatGPT Enkidu packet is preserved for later consideration; a revised opening-prelude review packet is not yet prepared. No Antigravity run, source clearance, manuscript, commissioned artwork, production assets or academic review has taken place. Stop at the review gate; audit/refine the plan if directed, and do not execute the pilot until explicitly approved.

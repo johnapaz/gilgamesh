@@ -2,7 +2,7 @@
 
 **Project:** Gilgamesh and Enkidu  
 **Prepared:** 2026-12-29  
-**Status:** Preliminary planning authorized and packet prepared. **Pilot execution is not authorized.**  
+**Status:** Retained historical planning proposal; superseded as the first milestone by GIL-D20 and the [prelude plan](prelude-plan.md). The recommendations below are preserved for later epic work and are not active assignments. **Pilot execution is not authorized.**  
 **Scope:** Reviewable proof-of-concept planning, not a finished script or illustration sequence.
 
 Read the [creator's note](../creator-note.md), [creative bible](../creative-bible.md), [source inventory](source-inventory.md) and [historical/scribal/visual research](historical-visual-research.md) alongside this packet.

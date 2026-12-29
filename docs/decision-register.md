@@ -2,7 +2,7 @@
 
 **Workshop:** Editorial and Creative Design Workshop  
 **Closed:** 2026-12-29  
-**Status:** Closed; all nineteen design directions captured. Execution remains explicitly gated.
+**Status:** Workshop closed; nineteen initial directions plus owner-approved GIL-D20 amendment (2026-12-29). Execution remains explicitly gated.
 
 These records summarize the owner's workshop decisions. Option labels are retained where the owner selected them; a descriptive resolution is used where the owner expressed the decision in prose. They govern the current direction and supersede provisional recommendations in the initial concept. They do not approve a specific text edition, license, artist, script, character design, or artwork.
 
@@ -27,6 +27,7 @@ These records summarize the owner's workshop decisions. Option labels are retain
 | GIL-D17 | C | Modular collected edition. Individual tablets and independent stories are distinct creative units suitable for eventual assembly into a unified collection. No final physical format, page count, distribution or release schedule approved. |
 | GIL-D18 | C | Open scholarship and expert consultation. Source traceability, transparent interpretation, and opportunities for independent feedback from historians, Assyriologists, translators and artists. No academic partner or endorsement assumed. |
 | GIL-D19 | C | First practical milestone: a small-scale proof of concept, following initial research. Test textual fidelity, the scribe frame, visual storytelling, contextual annotations and historical reasoning before an entire tablet or full production. |
+| GIL-D20 | Owner-approved post-workshop amendment | Open with a distinct King List prelude, moving from divine kingship, early rulers and immense reigns through the Flood and post-Flood succession toward Uruk, its rulers and Gilgamesh's origins, then transition into Tablet I at its actual opening. The art can progress from monumental abstraction toward more intimate, specific representation as source detail permits, without treating abstraction as disbelief. Preserve complete King List coverage in companion material, distinguish political succession from ancestry and keep related sources identifiable. Scribes are meaningful human characters whose craft, pride, loyalties, constraints, risks and ethical responsibilities shape the frame; attest facts and distinguish imagined private lives. GIL-P01 now plans a bounded opening-prelude test, not the Enkidu creation excerpt. All production/rights gates remain. |
 
 ## Cross-cutting rules
 
@@ -34,6 +35,6 @@ These records summarize the owner's workshop decisions. Option labels are retain
 - Combining variants is allowed when traceable and authorized. Full coverage and identifiable independent ancient compositions remain requirements.
 - The ancient narrative's extraordinary events and the framing stories are treated with different evidentiary care: do not claim historically unverified events, specific scribal circumstances, or invented dialogue as independently established facts.
 - A major alteration, source selection, rights decision, visual canon, commission, or publication commitment requires separate owner review.
-- No automatic work was authorized by closing this workshop. On 2026-12-29, the owner subsequently authorized GIL-P01 planning and public recording of the personal motivation involving Mark. The [creator's note](creator-note.md) and [review packet](preproduction/gil-p01-review-packet.md) record those developments; pilot execution remains gated. No deadlines, contractual obligations, expenditure, or public release are implied.
+- No automatic work was authorized by closing this workshop. On 2026-12-29, the owner subsequently authorized GIL-P01 planning and public recording of the personal motivation involving Mark. The [creator's note](creator-note.md) and [original Enkidu review packet](preproduction/gil-p01-review-packet.md) record those developments. GIL-D20 redirects planning to the [prelude](preproduction/prelude-plan.md); pilot execution remains gated. No deadlines, contractual obligations, expenditure, or public release are implied.
 
 See [creative bible](creative-bible.md) for the integrated governing design and [preproduction brief](antigravity-preproduction.md) for the gated next assignment.

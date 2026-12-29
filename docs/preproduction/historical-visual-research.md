@@ -2,6 +2,12 @@
 
 **Prepared:** 2026-12-29 | **Status:** Preliminary reference framework for planning. No final designs, image assets, expert validation or reuse permissions.
 
+## GIL-D20 addendum — initial priority: prelude and earlier scribal setting
+
+Research leads, not selected canon: the Ur III exemplar of the King List precedes the fall of Ur; later Isin rulers extended the tradition to assert succession. See [Ashmolean](https://ashmolean.org/sumerian-king-list) and [ETCSL](https://etcsl.orinst.ox.ac.uk/section2/tr211.htm). Research Ur III/Isin transitions, institutions, commissioning, material culture and dated witnesses independently from the ancient kings depicted. The [Lament for Sumer and Ur](https://etcsl.orinst.ox.ac.uk/cgi-bin/etcsl.cgi?text=t.2.2.3) is a separate composition useful for context. Do not infer a particular King's List scribe survived the siege, changed patrons or experienced danger without evidence. Consider the scribe's moral choices, pride, family, patron, craft and responsibility as historically informed original characterization; establish attested vs imagined distinctions. [ORACC colophon research](https://oracc.museum.upenn.edu/asbp/rlasb/librarycolophons/index.html) offers later comparative evidence about copying, not direct evidence about an Isin-era individual.
+
+Visual hypothesis: monumental abstraction and compressed time for sparse earliest accounts, richer specific environments and individual gestures as sources permit, with consistent motifs from the scribe's own world. Abstract does not mean fictional or less respected. Research dated visual evidence before proposing images; witness gaps and unknowns remain visible. The original epic-focused material below is retained for later work, not first-pilot approval.
+
 ## 1. Two periods, two worlds
 
 The legendary setting of Gilgamesh is in early third-millennium BCE southern Mesopotamia, often associated with Uruk in the Early Dynastic period. The [Metropolitan Museum of Art's Uruk essay](https://www.metmuseum.org/essays/uruk-the-first-city) discusses the growth of a major urban center, monumental mud-brick construction, the city wall and the uncertainty surrounding Gilgamesh as a historical king. The [Met's Gilgamesh essay](https://www.metmuseum.org/essays/gilgamesh) explains the difference between proposed setting and surviving literary witnesses. The [eBL corpus](https://www.ebl.lmu.de/corpus/L/1/4) describes the multiple later manuscripts.
