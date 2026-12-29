@@ -1,6 +1,6 @@
 # GIL-P01 — Prelude planning and study sequence
 
-**Approved direction:** GIL-D20 (2026-12-29); creative bible v0.2.  
+**Approved direction:** GIL-D20–GIL-D22 (2026-12-29); creative bible v0.3.  
 **Status:** Planning only. No final first-passages, scribe identity, title, source wording, visual canon, page count or production approved.
 
 The opening prelude establishes the world of the ancient kings, brings the reader toward Uruk and Gilgamesh, and transitions into the actual opening of Standard Babylonian Tablet I. It is not an extra ancient tablet or a claim to a recovered origin biography. The earlier [Enkidu pilot proposal](gil-p01-review-packet.md) is retained for later study; GIL-P01 now targets a short opening-prelude sequence.
@@ -45,8 +45,12 @@ The narrative takes ancient accounts seriously on their own terms; companion not
 
 Discovery anchors are not full verification or permissions. Verify actual witnesses, rights, dating, visual evidence and source use in the planned study. No independent specialist has endorsed the project.
 
-## Remaining opening decision (awaiting design exercise)
+## Opening approach and scale (approved D21–D22)
 
-Choose the reader's first point of entry into the prelude: immediately into the received King List, immediately into the scribe's historical circumstances, a scribe-led entry with political stakes revealed gradually, or an interwoven visual opening. Preserve the central scribal frame whichever is chosen. Exact characterization, period, source witnesses, presentation and first-pilot scope remain review decisions.
+All four opening techniques are available: ancient wonder, historical/political tension, intimate scribal work, and interwoven visual transitions. The source and the scribe determine the arrangement. Prioritize the ancient account's own words when it begins; retain scholarly context separately where appropriate. Incorporate ordinary people's ingenuity, everyday activity and experience of power within existing scenes. Avoid turning the prelude into biographies of every king, an invented explanation of divine ancestry or a new narrative about commoners. Gods lacking physical descriptions can remain unseen; establish scale and embodied continuity for appearing figures when studying their sources, with the interpretive framework in D22.
+
+## Study progress and next focused planning decision
+
+See [Studies 01–03](studies-01-03.md) for preliminary findings and source leads. A bounded first sequence could cover King List lines 1–4 (the origin of kingship at Eridu and Alulim's recorded reign), contextualized by the Flood Story's account of the crown and throne and the Ur witness's divine appointment of Alulim if separately approved. A scribe's encounter with inherited material could introduce or frame the episode; the distinct sources must remain identifiable. Alternatives include a spare presentation of the King List alone, or a selectively supplemented sequence. Research the actual scribal context and verify the passage-level witnesses before locking the plan. Do not represent unmeasured ancient kings or gods with invented precise sizes. The final opening panels, source selection, exact historical witness, framing voice and pilot scope remain open.
 
 No publication, collaborator outreach, licensing, expenditure, Antigravity execution or finished art is authorized. The creator's motivations and Mark's place in the project remain as authorized in the [creator's note](../creator-note.md).

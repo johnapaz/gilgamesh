@@ -62,6 +62,8 @@ No protected translation text is reproduced in this inventory. No licensing arra
 
 No modern wording, source images or full adaptations of related literature are cleared or approved. The prelude is distinct from the twelve-tablet epic and complete King List source coverage remains a companion obligation.
 
+Further preliminary findings, artifact identifiers and visual-scale leads from Studies 01–03 are tracked in [studies-01-03.md](studies-01-03.md). This includes the Sumerian Flood Story witnesses from Nippur and Ur, Eridu archaeology and descriptions of divine embodiment. Review GIL-D22 before using any inferred physical dimensions.
+
 ## Retained epic pilot passage anchors — later candidates
 
 **Candidate A (recommended): SB-I 93–114.** In George's eBL line numbering: divine commission to create a rival (93–96), Aruru's acts and creation of Enkidu (97–102), his physical and social condition (103–107), his life among animals (108–110), and the hunter's repeated encounters/reaction (111–114). Some translation readings in the passage are bracketed or restored; mark them in a full collation. The context immediately before 93 requires review before adding narratorial context. If any subsequent line is needed for a coherent ending, add it only after reading and approval. No large invented gap is needed.

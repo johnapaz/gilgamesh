@@ -7,6 +7,7 @@ This repository is a Mixt Media Studio literary/artistic project, not a software
 - [README.md](README.md)
 - [docs/creator-note.md](docs/creator-note.md)
 - [docs/preproduction/prelude-plan.md](docs/preproduction/prelude-plan.md)
+- [docs/preproduction/studies-01-03.md](docs/preproduction/studies-01-03.md)
 - [docs/preproduction/gil-p01-review-packet.md](docs/preproduction/gil-p01-review-packet.md) (retained later candidate)
 - [docs/creative-bible.md](docs/creative-bible.md)
 - [docs/decision-register.md](docs/decision-register.md)
@@ -16,7 +17,7 @@ The [initial concept](docs/concept.md) is archival. The creative bible and decis
 
 ## Activation and scope
 
-- The nineteen-decision workshop is closed; GIL-D20 is an approved post-workshop amendment. The owner authorized prelude-first GIL-P01 planning on 2026-12-29. The initial Enkidu packet remains a later candidate; do not run it first. No pilot production is active.
+- The nineteen-decision workshop is closed; GIL-D20–GIL-D22 are approved post-workshop amendments. The owner authorized prelude-first GIL-P01 planning on 2026-12-29. The initial Enkidu packet remains a later candidate; do not run it first. No pilot production is active.
 - The preproduction brief governs the planning/review scope, not a standing authorization for execution. Further refinements must remain within the owner's authorization.
 - Stop for owner review and source-use clearance before generating finished illustration assets, constructing a manuscript or producing a pilot.
 - After separate approval, execute only the approved short sequence. No automatic expansion to a tablet, full collection, external communication, expenditure, commissions, contracts, licensing or publication.
