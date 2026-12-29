@@ -1,9 +1,9 @@
-# Gilgamesh and Enkidu — Creative bible v0.2
+# Gilgamesh and Enkidu — Creative bible v0.3
 
 **Mixt Media Studio | Editorial foundation**  
 **Workshop closed:** 2026-12-29  
-**Authority:** Approved design directions in [GIL-D01–GIL-D20](decision-register.md). This document integrates them. The [initial concept](concept.md) remains an archival record.  
-**Status:** Design foundation established; owner authorized GIL-P01 planning on 2026-12-29. GIL-D20 approved after the workshop. [Prelude planning](preproduction/prelude-plan.md) now takes priority; the [original Enkidu pilot packet](preproduction/gil-p01-review-packet.md) is retained for later consideration. Pilot execution remains unauthorized.
+**Authority:** Approved design directions in [GIL-D01–GIL-D22](decision-register.md). This document integrates them. The [initial concept](concept.md) remains an archival record.  
+**Status:** Design foundation established; owner authorized GIL-P01 planning on 2026-12-29. GIL-D20–GIL-D22 approved after the workshop. [Prelude planning](preproduction/prelude-plan.md) now takes priority; the [original Enkidu pilot packet](preproduction/gil-p01-review-packet.md) is retained for later consideration. Pilot execution remains unauthorized.
 
 ## 1. The work
 
@@ -89,7 +89,9 @@ The opening scribal frame should explore the human responsibilities, pride, diff
 
 A possible later research setting is the library of Ashurbanipal at Nineveh and the turbulent later history of the city. This is a research lead, not a selected frame setting, and not proof that a particular known Gilgamesh scribe was under a particular threat. The narrator's identity, exact period, commissioning circumstances and occurrence in each story remain open.
 
-### Integrating the two
+### Integrating the two (D21)
+
+Use the four opening approaches as a flexible vocabulary: ancient wonder, historical tension, intimate scribal work, and interwoven visual transitions. They may occur within one sequence or independently, according to the story and scribe. The actual opening arrangement remains a passage-level decision. Let the ancient words lead when their account begins; offer necessary context through story, frame or optional notes. Show ordinary people within existing scenes where useful, including their skills, agency, labor and experience of power; no extra fictional storylines or required page count are implied. Distinguish invented incidental details from recovered testimony.
 
 Use the frame to illuminate the origin and transmission of stories, variants, patronage, scribal material culture, mythology, politics and cultural context. Scribes can introduce, interrupt, reflect on, compare or preserve an account. Their framing should never overpower the ancient work or imply invented biography is source narrative.
 
@@ -153,6 +155,14 @@ Research and compare original directions informed by period-appropriate artifact
 Start from the ancient text's physical descriptions and essential qualities. Build model sheets with source anchors, observable traits, silhouette, costume, social role, expressions, allowable changes and confidence. Where versions differ, document the differences rather than forcing arbitrary uniformity. Recognizable identity across artistic voices is more important than identical rendering. Do not replace a source-described trait simply to achieve a fashionable visual result.
 
 Treat Enkidu as a fully realized character; do not merely make him the object of Gilgamesh's grief. Respect his agency, transformation, choices, relationships, and the differences among source traditions.
+
+### Physical scale and divine embodiment (D22)
+
+Maintain internally consistent dimensions when an extraordinary figure actually appears. Use explicit textual measurements first, followed by direct comparisons, described interactions and environmental constraints, relevant ancient art and related accounts, then documented artistic inference. A consistent visual design may draw on the hypothesis of a broad but uneven decline in exceptional stature and potential longevity across the ages, possibly associated with divine-human ancestry. The King List records reigns: within a literal personal-reign interpretation they are minimum lifetimes, but they do not independently establish lifespan, biological ancestry or height. Neither an ancient hereditary mechanism nor historical evidence of gigantic human populations is established. No mathematical relationship between divinity, age and height is required; preserve variation and exceptional later individuals. Use the hypothesis internally where evidence is silent and it does not contradict a source. Do not assert it in narration as recovered testimony or impose a modern cosmology on the account.
+
+Distinguish literal bodily size, the form of a divine manifestation in a described encounter, and hieratic or expressive artistic enlargement. Do not infer anatomical measures from oversized art or cosmic similes alone. A character's source-specific dimensions and any interpretive value must be recorded separately with confidence and variant distinctions. Older gods lacking descriptions should remain unseen or be evoked indirectly; individual primordial king portraits and biographies are unnecessary unless the narrative has a specific, supported need. Focus physical design on figures actually appearing in the epic and separately authorized sequences. Show human ingenuity in the material world, respecting the people responsible for its construction and maintenance.
+
+For each appearing character create a scale and continuity sheet as needed: passage/witness, dimensions or comparisons, status (attested textual description, reconstruction or conjecture), scale relative to other characters, and implications for architecture, furniture, clothing, implements, animals and shared environments. Avoid fixing exact dimensions for as-yet unstudied characters. [Studies 01–03](preproduction/studies-01-03.md) supply preliminary leads, not a locked visual canon.
 
 ### Scale and rhythm
 
