@@ -184,7 +184,7 @@ One of his brothers takes him by the hand to help him up. He gets a good grip an
 
 He tries again. This time he folds the fingers round his own hand and holds them there. As soon as he lets go they open.
 
-They get him upright between them. He can put no lift into his feet. His toes drag in the dust.
+They get him upright between them. He cannot lift his feet. His toes drag in the dust.
 
 They ought to take him back to Uruk. How are they to get him there? They ought to take him home to the district of Kulaba. How are they to get him there?
 
@@ -226,7 +226,7 @@ Lugalbanda comes out of the cave.
 
 A god has made plants spring up that can save his life. The mountain streams bring water that can save his life. He bites into the plants. He takes a sip of water. He bites again and drinks again.
 
-On the mountainside he breaks into a run. Soon he is bounding along the mountainside with the wild, loose gait of a young ass.
+He breaks into a run. Soon he is bounding along the mountainside with the wild, loose gait of a young ass.
 
 He is very strong again. He is also quite alone.
 
@@ -350,7 +350,7 @@ Dumuzi waits. He can feel through the bottom of the basket just how heavy it is.
 
 The man lets go.
 
-By the time the stranded boat lifts and swings free there are people all along the bank passing baskets back to its owner. Dumuzi’s boat is half full of water. The other fishermen are long gone.
+By the time the stranded boat lifts and swings free, there are people all along the bank passing baskets back to its owner. Dumuzi’s boat is half full of water. The other fishermen are long gone.
 
 Now the channel is open. He could go.
 
@@ -434,7 +434,7 @@ Rīm-Sîn looks at Nūr.
 
 There is still a little writing below the double line. The king asks whose name it is.
 
-For the first time since the reading began, the old man answers him.
+For the first time since the reading began, the old man speaks.
 
 He gives his own.
 
