@@ -3,7 +3,7 @@
 **Studio:** Mixt Media Studio  
 **Working title:** Gilgamesh and Enkidu  
 **Recorded:** 2026-12-28  
-**Status:** Idea captured; deliberately deferred. No workshop, preproduction, translation selection, scripting, or illustration production has been authorized.
+**Status of this record:** Archival pre-workshop proposal (2026-12-28). The workshop closed 2026-12-29; see [creative bible](creative-bible.md) and [decision register](decision-register.md) for current approved design. The provisional statements below are retained as a historical snapshot and are not active instructions. Preproduction and production remain unauthorized.
 
 ## Creative vision
 
