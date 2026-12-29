@@ -2,7 +2,7 @@
 
 **Prepared:** 2026-12-29 | **Status:** Initial discovery and source comparison; not a completed critical edition, approved translation, or rights clearance.
 
-This inventory covers the approved initial collection at work/tablet level. For the first proposed pilot it identifies bounded passage references. A complete witness-level collation and line-by-line coverage audit remain future work. This document contains major plot labels in its coverage table; readers avoiding spoilers can skip that table.
+This inventory covers the approved initial collection at work/tablet level. The initial bounded epic passage references remain useful later candidates; GIL-D20 now prioritizes the King List prelude. See the [prelude plan](prelude-plan.md) for the study sequence. A complete witness-level collation and line-by-line coverage audit remain future work. This document contains major plot labels in its coverage table; readers avoiding spoilers can skip that table.
 
 ## Source families
 
@@ -53,7 +53,16 @@ The initial collection contains twelve tablets and five distinct Sumerian story 
 
 No protected translation text is reproduced in this inventory. No licensing arrangement, textual edition, purchase, or commercial use is approved. Noncommercial intention does not remove the need to verify permissions.
 
-## Pilot passage anchors — bounded planning references
+## Prelude source priorities (GIL-D20; discovery leads only)
+
+- [Oxford ETCSL 2.1.1](https://etcsl.orinst.ox.ac.uk/section2/tr211.htm) and [Ashmolean Weld-Blundell Prism](https://ashmolean.org/sumerian-king-list): compare pre-Flood section, Flood transition, post-Flood dynasties, Uruk, Gilgamesh and later continuation. Identify the earliest Ur III manuscript and variant histories; verify textual readings, reign numbers, dates, witness boundaries and rights.
+- [ETCSL Lament for Ur](https://etcsl.orinst.ox.ac.uk/cgi-bin/etcsl.cgi?text=t.2.2.2) and [Lament for Sumer and Ur](https://etcsl.orinst.ox.ac.uk/cgi-bin/etcsl.cgi?text=t.2.2.3): optional context around the collapse of Ur and lived loss, not passages in the King List.
+- Enmerkar and Lugalbanda literary compositions in the [ETCSL corpus](https://etcsl.orinst.ox.ac.uk/): identify independent works and variants, and decide selected context only after study. Political predecessors need not be biological ancestors.
+- [SB-I](https://www.ebl.lmu.de/corpus/L/1/4/SB/I), [ORACC Ninsun](https://oracc.museum.upenn.edu/amgg/listofdeities/ninsumun/), the King List's uncertain paternity reading and [Aelian's later Gilgamos tradition (scholarly study)](https://www.cambridge.org/core/books/abs/literature-and-culture-in-the-roman-empire-96235/gilgamos-in-rome/96E1DFCEF593227955B88C423CBE0214): compare without harmonizing ancestry, divine formation and infancy traditions. Treat the much later account as a separate transmission tradition; no automatic inclusion.
+
+No modern wording, source images or full adaptations of related literature are cleared or approved. The prelude is distinct from the twelve-tablet epic and complete King List source coverage remains a companion obligation.
+
+## Retained epic pilot passage anchors — later candidates
 
 **Candidate A (recommended): SB-I 93–114.** In George's eBL line numbering: divine commission to create a rival (93–96), Aruru's acts and creation of Enkidu (97–102), his physical and social condition (103–107), his life among animals (108–110), and the hunter's repeated encounters/reaction (111–114). Some translation readings in the passage are bracketed or restored; mark them in a full collation. The context immediately before 93 requires review before adding narratorial context. If any subsequent line is needed for a coherent ending, add it only after reading and approval. No large invented gap is needed.
 
