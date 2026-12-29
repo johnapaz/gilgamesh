@@ -1,7 +1,7 @@
 # GIL-P01 — Prelude planning and study sequence
 
-**Approved direction:** GIL-D20–GIL-D22 (2026-12-29); creative bible v0.3.  
-**Status:** Planning only. No final first-passages, scribe identity, title, source wording, visual canon, page count or production approved.
+**Approved direction:** GIL-D20–GIL-D23 (2026-12-29); creative bible v0.4.  
+**Status:** Planning only. No final first-passages, title, source wording, visual canon, page count or production approved.
 
 The opening prelude establishes the world of the ancient kings, brings the reader toward Uruk and Gilgamesh, and transitions into the actual opening of Standard Babylonian Tablet I. It is not an extra ancient tablet or a claim to a recovered origin biography. The earlier [Enkidu pilot proposal](gil-p01-review-packet.md) is retained for later study; GIL-P01 now targets a short opening-prelude sequence.
 
@@ -14,11 +14,13 @@ The opening prelude establishes the world of the ancient kings, brings the reade
 | III — Returning kingship | Post-Flood succession, cities and competing accounts. | Gradually more recognizable landscapes, institutions and human-scale relationships. |
 | IV — Uruk | Early rulers and traditions concerning Enmerkar, Lugalbanda and others; separately identify selectively used literary sources. | Individual characters, researched material culture and more sustained sequences. |
 | V — Gilgamesh's origins | Divine ancestry/form, competing accounts and gaps; distinguish dynastic succession from biological ancestry. | Intimate and specific where evidence permits; use abstraction, contrast or absence where appropriate. |
-| Transition | Return to or continue the framing scribe, then enter Tablet I at the source's opening; no invented childhood arc presented as recovered. | Connect through visual motifs; retain the epic's retrospective prologue. |
+| Transition | Close Nūr’s confrontation, then change scribe, era and purpose for Tablet I at the source's opening; no invented childhood arc presented as recovered. | Connect through visual motifs; retain the epic's retrospective prologue. |
 
 Full King List treatment belongs in the scholarly companion; the prelude stops at the narrative transition, not the end of the source list. The prelude can selectively draw upon distinct ancient works with explicit provenance and separate owner approval of supplemental material. No full Enmerkar/Lugalbanda collection expansion has been authorized.
 
 ## Scribes as custodians of memory
+
+Follow [The captive scholar](captive-scholar.md) for GIL-D23. The [Study 04](study-04-first-scribe.md) attribution informs the fictional frame. Study 05 on captivity and royal authority comes next. Complete the prelude before researching Tablet I’s narrator.
 
 The frame is a connected human story. Scribes reach into inherited records and traditions, caring about craft and the lives and events they transmit. They may be loyal, ambitious, devout, defiant, grieving, cooperative, fearful or determined to preserve what they believe true despite personal disadvantage. Develop nuanced, historically plausible people rather than uniform villains, victims or heroic dissidents. A scribe's visual world and the form of their recounting may quietly echo each other.
 
@@ -51,6 +53,6 @@ All four opening techniques are available: ancient wonder, historical/political 
 
 ## Study progress and next focused planning decision
 
-See [Studies 01–03](studies-01-03.md) for preliminary findings and source leads. A bounded first sequence could cover King List lines 1–4 (the origin of kingship at Eridu and Alulim's recorded reign), contextualized by the Flood Story's account of the crown and throne and the Ur witness's divine appointment of Alulim if separately approved. A scribe's encounter with inherited material could introduce or frame the episode; the distinct sources must remain identifiable. Alternatives include a spare presentation of the King List alone, or a selectively supplemented sequence. Research the actual scribal context and verify the passage-level witnesses before locking the plan. Do not represent unmeasured ancient kings or gods with invented precise sizes. The final opening panels, source selection, exact historical witness, framing voice and pilot scope remain open.
+See [Studies 01–03](studies-01-03.md) for preliminary findings and source leads. A bounded first sequence could cover King List lines 1–4 (the origin of kingship at Eridu and Alulim's recorded reign), contextualized by the Flood Story's account of the crown and throne and the Ur witness's divine appointment of Alulim if separately approved. Nūr begins in the king’s presence; the distinct sources must remain identifiable. Alternatives include a spare presentation of the King List alone, or a selectively supplemented sequence. Research the actual scribal context and verify the passage-level witnesses before locking the plan. Do not represent unmeasured ancient kings or gods with invented precise sizes. The final opening panels, source selection, exact historical witness, framing voice and pilot scope remain open.
 
 No publication, collaborator outreach, licensing, expenditure, Antigravity execution or finished art is authorized. The creator's motivations and Mark's place in the project remain as authorized in the [creator's note](../creator-note.md).

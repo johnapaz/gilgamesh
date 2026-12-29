@@ -1,9 +1,9 @@
-# Gilgamesh and Enkidu — Creative bible v0.3
+# Gilgamesh and Enkidu — Creative bible v0.4
 
 **Mixt Media Studio | Editorial foundation**  
 **Workshop closed:** 2026-12-29  
-**Authority:** Approved design directions in [GIL-D01–GIL-D22](decision-register.md). This document integrates them. The [initial concept](concept.md) remains an archival record.  
-**Status:** Design foundation established; owner authorized GIL-P01 planning on 2026-12-29. GIL-D20–GIL-D22 approved after the workshop. [Prelude planning](preproduction/prelude-plan.md) now takes priority; the [original Enkidu pilot packet](preproduction/gil-p01-review-packet.md) is retained for later consideration. Pilot execution remains unauthorized.
+**Authority:** Approved design directions in [GIL-D01–GIL-D23](decision-register.md). This document integrates them. The [initial concept](concept.md) remains an archival record.  
+**Status:** Design foundation established; owner authorized GIL-P01 planning on 2026-12-29. GIL-D20–GIL-D23 approved after the workshop. [Prelude planning](preproduction/prelude-plan.md) now takes priority; the [original Enkidu pilot packet](preproduction/gil-p01-review-packet.md) is retained for later consideration. Pilot execution remains unauthorized.
 
 ## 1. The work
 
@@ -87,7 +87,11 @@ Royal commissions and political histories can be meaningful contexts. Do not ass
 
 The opening scribal frame should explore the human responsibilities, pride, difficulty and serious stakes of preserving memories across generations. Research Ur III and Isin-era commissioning and political claims following the fall of Ur as candidate contexts; the King List existed before that fall and was extended across later regimes. Scribes may have conflicting loyalties to rulers, gods, family, teachers, inherited records, personal safety and posterity. Some may value accurate transmission above personal advantage or their patron's legacy. Treat individual motives and danger as imaginative possibilities, not documented facts without evidence; avoid making every scribe a victim or dissident. The frame is a second, connected human story, never a replacement for the ancient accounts.
 
-A possible later research setting is the library of Ashurbanipal at Nineveh and the turbulent later history of the city. This is a research lead, not a selected frame setting, and not proof that a particular known Gilgamesh scribe was under a particular threat. The narrator's identity, exact period, commissioning circumstances and occurrence in each story remain open.
+A possible later research setting is the library of Ashurbanipal at Nineveh and the turbulent later history of the city. This is a research lead, not a selected frame setting, and not proof that a particular known Gilgamesh scribe was under a particular threat. Later narrators remain open.
+
+### The captive scholar (D23)
+
+The [prelude frame](preproduction/captive-scholar.md) dramatizes Nūr-Ninšubur as an elder whom the king secured alive through substantial concessions in war. Three brief encounters punctuate the King List. The captive commands the court’s best scholars, assumes a regal bearing in the king’s absence and recoils under his returning gaze. The king warns him about legitimizing rivals and later discovers apparent disobedience. Leave room for accidental offense. Treat this characterization as fiction. Finish the prelude before moving to a new scribe, era and objective in Tablet I.
 
 ### Integrating the two (D21)
 
