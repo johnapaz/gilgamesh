@@ -34,6 +34,6 @@ These records summarize the owner's workshop decisions. Option labels are retain
 - Combining variants is allowed when traceable and authorized. Full coverage and identifiable independent ancient compositions remain requirements.
 - The ancient narrative's extraordinary events and the framing stories are treated with different evidentiary care: do not claim historically unverified events, specific scribal circumstances, or invented dialogue as independently established facts.
 - A major alteration, source selection, rights decision, visual canon, commission, or publication commitment requires separate owner review.
-- No automatic work has been authorized by closing this workshop. No deadlines, contractual obligations, expenditure, or public release are implied.
+- No automatic work was authorized by closing this workshop. On 2026-12-29, the owner subsequently authorized GIL-P01 planning and public recording of the personal motivation involving Mark. The [creator's note](creator-note.md) and [review packet](preproduction/gil-p01-review-packet.md) record those developments; pilot execution remains gated. No deadlines, contractual obligations, expenditure, or public release are implied.
 
 See [creative bible](creative-bible.md) for the integrated governing design and [preproduction brief](antigravity-preproduction.md) for the gated next assignment.
