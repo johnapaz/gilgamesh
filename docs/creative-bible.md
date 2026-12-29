@@ -1,9 +1,9 @@
-# Gilgamesh and Enkidu — Creative bible v0.1
+# Gilgamesh and Enkidu — Creative bible v0.2
 
 **Mixt Media Studio | Editorial foundation**  
 **Workshop closed:** 2026-12-29  
-**Authority:** Approved design directions in [GIL-D01–GIL-D19](decision-register.md). This document integrates them. The [initial concept](concept.md) remains an archival record.  
-**Status:** Design foundation established; owner authorized GIL-P01 planning on 2026-12-29. [Initial planning review packet](preproduction/gil-p01-review-packet.md) prepared; pilot execution remains unauthorized.
+**Authority:** Approved design directions in [GIL-D01–GIL-D20](decision-register.md). This document integrates them. The [initial concept](concept.md) remains an archival record.  
+**Status:** Design foundation established; owner authorized GIL-P01 planning on 2026-12-29. GIL-D20 approved after the workshop. [Prelude planning](preproduction/prelude-plan.md) now takes priority; the [original Enkidu pilot packet](preproduction/gil-p01-review-packet.md) is retained for later consideration. Pilot execution remains unauthorized.
 
 ## 1. The work
 
@@ -30,6 +30,7 @@ The project is literature, visual art, historical inquiry, and a way for its cre
 
 ### Initial collection
 
+0. **Opening prelude:** a dedicated treatment of the Sumerian King List, narrowing from divine kingship and the earliest reigns through the Flood and post-Flood successions to Uruk, its dynastic predecessors, Gilgamesh's ancestry and competing origins traditions. It is a distinct companion composition, not an additional tablet of the epic. Related works may supply clearly identified, selectively adapted context; complete adaptation of those additional works is not yet approved.
 1. All twelve tablets of the Standard Babylonian Epic of Gilgamesh, accounting for all recoverable material of the adopted editorial corpus and preserving Tablet XII's distinctive narrative relationship to the preceding work.
 2. Full, separately identified graphic adaptations of the five earlier Sumerian Gilgamesh stories:
    - Gilgamesh and Aga (Akka).
@@ -37,11 +38,11 @@ The project is literature, visual art, historical inquiry, and a way for its cre
    - Gilgamesh and the Bull of Heaven.
    - Gilgamesh, Enkidu and the Netherworld.
    - The Death of Gilgamesh.
-3. Dedicated illustrated treatment of the Sumerian King List, kingship and its connection to Gilgamesh's literary and historical traditions. Exact integration remains open.
+3. A scholarly companion, including full treatment of the King List as a source (not ending its record with Gilgamesh), source comparisons, context, uncertainties and lacunae. Exact companion format and placement of the independent stories remain open.
 
 These titles are working English titles; verify source names, transliterations, witness structure, textual extent and chronology in research. Preserve different versions of the Huwawa and other traditions as the evidence requires. The five earlier stories are independent ancient works, not missing chapters to silently insert into the Babylonian epic.
 
-The King List may function as a prologue, interlude, companion, epilogue or its own modular unit. Its legendary lengths of reign and succession of cities offer a visual opportunity to take the accounts seriously as told while explaining provenance, variation, political context and limits of historical corroboration separately.
+The prelude opens with the King List and transitions to the actual opening of Tablet I after exploring Gilgamesh's origins. Treat extraordinary stated reigns and events as real within the recounted world; do not invent reign phases or explanations as ancient evidence. The prelude's artistic language may move from monumental, abstract, compressed representations of immense time into increasingly specific, intimate storytelling where surviving accounts permit it. Abstraction expresses scale, memory, sparse evidence or interpretation—not disbelief, nor a mandatory linear hierarchy of truth. The independent King List's complete record and manuscript differences remain available in companion material. Do not conflate political succession with biological descent. See [prelude plan](preproduction/prelude-plan.md).
 
 ### Future scope
 
@@ -84,7 +85,9 @@ Develop each scribe's historical world before inventing personal context:
 
 Royal commissions and political histories can be meaningful contexts. Do not assume all scribes worked under duress or that every text was politically manipulated. Use evidence where we have it and explicitly identify imagined scenes, private motivations, and dialogue where we do not.
 
-A possible research setting is the library of Ashurbanipal at Nineveh and the turbulent later history of the city. This is a research lead, not a selected frame setting, and not proof that a particular known Gilgamesh scribe was under a particular threat. The narrator's identity, exact period, commissioning circumstances and occurrence in each story remain open.
+The opening scribal frame should explore the human responsibilities, pride, difficulty and serious stakes of preserving memories across generations. Research Ur III and Isin-era commissioning and political claims following the fall of Ur as candidate contexts; the King List existed before that fall and was extended across later regimes. Scribes may have conflicting loyalties to rulers, gods, family, teachers, inherited records, personal safety and posterity. Some may value accurate transmission above personal advantage or their patron's legacy. Treat individual motives and danger as imaginative possibilities, not documented facts without evidence; avoid making every scribe a victim or dissident. The frame is a second, connected human story, never a replacement for the ancient accounts.
+
+A possible later research setting is the library of Ashurbanipal at Nineveh and the turbulent later history of the city. This is a research lead, not a selected frame setting, and not proof that a particular known Gilgamesh scribe was under a particular threat. The narrator's identity, exact period, commissioning circumstances and occurrence in each story remain open.
 
 ### Integrating the two
 
@@ -187,7 +190,7 @@ A repeatable study-to-creation cycle:
 7. Produce separate art, text and page layouts when authorized; verify continuity, readability, and source fidelity.
 8. Review and document choices, permissions, corrections and learning. Save editable files and final artifacts.
 
-Each tablet and independent story is a modular creative unit with its own contextual material. Design for eventual cohesive assembly without premature commitments to trim size, length, digital interactivity or release structure.
+Begin with a King List study and provenance comparison, relevant political/scribal context, then research Uruk's predecessors and origin traditions before outlining the prelude and selecting a bounded opening proof of concept. The prelude, each tablet and each independent story are modular creative units with their own contextual material. Design for eventual cohesive assembly without premature commitments to trim size, length, digital interactivity or release structure.
 
 ## 11. First milestone: proof of concept
 
@@ -197,7 +200,7 @@ Each tablet and independent story is a modular creative unit with its own contex
 
 **Second gate — owner approves pilot brief and source use:** Produce only the approved short sequence. Approximately six to ten pages was suggested during the workshop but is not a fixed requirement. Scope follows the chosen passage. A strong candidate should test:
 - A source-faithful sequential story with compelling reading order.
-- Enkidu's role and/or the project's relationship-centered emphasis.
+- For the prelude, the relationship between the scribe's human world and the immense time and scale of inherited kingship; for subsequent epic sequences, Enkidu's agency and the relationship-centered emphasis.
 - A clearly distinguished, plausible scribal framing sequence.
 - Historical reference and purposeful expressive choices.
 - Contextual annotation that is attractive and informative.
@@ -205,7 +208,7 @@ Each tablet and independent story is a modular creative unit with its own contex
 - A restrained treatment of mature content if the selected passage warrants it.
 - Continuity and an art-production method that accommodates possible human collaboration.
 
-Do not artificially force every thematic test into the same passage. Earlier suggestions of scenes spanning Uruk, Humbaba, mourning and the Flood remain candidates for later visual tests, not the approved first story. No passage, artist, setting, style or final page count has been approved. The preliminary packet recommends a bounded sequence in SB-I 93–114, a fictional scribal frame and an adjustable eight-page map for review.
+Do not artificially force every thematic test into the same passage. Earlier suggestions of scenes spanning Uruk, Humbaba, mourning and the Flood remain candidates for later visual tests, not the approved first story. No passage, artist, setting, style or final page count has been approved. The first candidate must now be a bounded opening segment of the prelude (not the entire King List or prelude). The prior SB-I 93–114 Enkidu proposal and eight-page map remain useful later candidates, not the first assignment.
 
 **Third gate — review:** assess fidelity, reading experience, historical context, art, scribe frame, workflow viability and rights/provenance. Decide whether to revise or expand. Do not automatically authorize a tablet or complete collection.
 
@@ -225,7 +228,7 @@ Review for recoverable textual coverage, fidelity, clarity of composites, histor
 ## 13. Explicitly unresolved
 
 - Primary source editions, exact translation(s), licenses and passage-level editorial apparatus.
-- Corpus-wide inventory, treatment of variants and the precise King List integration.
+- Corpus-wide inventory, treatment of variants, precise King List witness boundaries, length, companion format and selection of related prelude material.
 - Which scribes, dates, places and commissions are appropriate; how much fictional framing each unit needs.
 - Exact typography, style directions, character appearance, art models, and collaborator participation.
 - Which sequence constitutes the first pilot, final page count, budget, tools, delivery format and schedule.
