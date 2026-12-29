@@ -1,8 +1,8 @@
 # Antigravity — GIL-P01 preproduction and proof-of-concept brief
 
 **Project:** Gilgamesh and Enkidu | Mixt Media Studio  
-**Status:** Prepared following design workshop; **deferred, not an active assignment.**  
-**Activation:** The owner must explicitly authorize GIL-P01 planning. Only a separate approval of the pilot scope and source use authorizes production of the short illustrated sequence. No full-collection work, external outreach, agreements, purchases or publication are authorized.
+**Status:** GIL-P01 planning authorized 2026-12-29; preliminary [owner review packet](preproduction/gil-p01-review-packet.md) prepared in ChatGPT. Antigravity itself has not run; pilot execution remains unauthorized.  
+**Activation:** The owner authorized GIL-P01 planning in the project conversation. Only a separate approval of the pilot scope and source use authorizes production of the short illustrated sequence. No full-collection work, external outreach, agreements, purchases or publication are authorized.
 
 ## Governing materials
 
@@ -11,10 +11,12 @@ Read:
 2. [Creative bible v0.1](creative-bible.md)
 3. [Decision register GIL-D01–GIL-D19](decision-register.md)
 4. [Initial concept](concept.md) (archival context only)
+5. [Creator's note](creator-note.md) (owner-approved public motivations)
+6. [GIL-P01 review packet](preproduction/gil-p01-review-packet.md), [source inventory](preproduction/source-inventory.md) and [historical/visual research](preproduction/historical-visual-research.md) (initial planning; audit and refine rather than duplicate)
 
 The creative bible and decision register supersede preliminary choices in the initial concept. Do not repeat already settled design decisions unless new evidence materially changes the issue; surface any proposed changes to the owner.
 
-## Copyable activation prompt — use only when ready
+## Copyable activation prompt — for a future Antigravity planning session
 
 ```text
 MIXT MEDIA STUDIO
@@ -26,8 +28,10 @@ Read AGENTS.md, docs/creative-bible.md,
 docs/decision-register.md and
 docs/antigravity-preproduction.md in full.
 
-Prepare the GIL-P01 planning artifacts described
-in the preproduction brief. Work from the approved
+Review the existing initial planning artifacts in
+docs/preproduction/ and the creator's note. Audit,
+refine and verify the GIL-P01 planning proposal in
+accordance with the brief. Work from the approved
 nineteen decisions, and explain open questions.
 
 My objective is to learn the epic through making
@@ -130,4 +134,4 @@ Completion does not authorize an entire tablet or the entire collection. Return 
 
 ## Status
 
-Design workshop closed. No Antigravity run, source clearance, manuscript, commissioned artwork, production assets or academic review has taken place. This brief is ready for owner activation when desired.
+Design workshop closed. The owner authorized planning and the initial ChatGPT planning review packet is prepared. No Antigravity run, source clearance, manuscript, commissioned artwork, production assets or academic review has taken place. Stop at the review gate; audit/refine the plan if directed, and do not execute the pilot until explicitly approved.
