@@ -5,7 +5,7 @@ A Mixt Media Studio graphic novel project inspired by the Epic of Gilgamesh and 
 A complete, historically grounded adaptation that places the friendship, agency and influence of Enkidu alongside Gilgamesh's journey, while respecting the ancient texts, their narrative structures and cultural contexts. A recurring multi-generational scribal frame explores how the stories were recorded, commissioned, transmitted and preserved.
 
 **Working title:** Gilgamesh and Enkidu  
-**Status:** Editorial and creative workshop complete; GIL-D20 approved; prelude-first GIL-P01 planning authorized. The prior Enkidu review packet is retained for later work. Pilot execution awaits separate approval.  
+**Status:** Editorial and creative workshop complete; GIL-D20–GIL-D22 approved; prelude-first GIL-P01 planning authorized. The prior Enkidu review packet is retained for later work. Pilot execution awaits separate approval.  
 **First milestone:** A research-grounded, short opening-prelude proof of concept; not the full prelude, a tablet, or a production run.
 
 > Make the ancient world accessible without making it modern.
@@ -24,11 +24,12 @@ The collection is designed for learning, artistic exploration and literary story
 
 - [Creator's note](docs/creator-note.md) — friendship, grief, the project's origin and why Enkidu matters.
 - [Prelude plan](docs/preproduction/prelude-plan.md) — current first study and proof-of-concept planning direction.
+- [Studies 01–03](docs/preproduction/studies-01-03.md) — King List, Eridu, Alulim, Enki, and textual physical scale; research leads and limitations.
 - [Original Enkidu pilot review packet](docs/preproduction/gil-p01-review-packet.md) — retained as a later candidate, not the current first pilot.
 - [Preliminary source and rights inventory](docs/preproduction/source-inventory.md) — initial corpus map, source anchors and verification limits.
 - [Historical, scribal and visual research](docs/preproduction/historical-visual-research.md) — candidate settings, evidence matrix and original visual directions.
-- [Creative bible v0.2](docs/creative-bible.md) — governing editorial and artistic direction.
-- [Decision register](docs/decision-register.md) — nineteen workshop decisions and the GIL-D20 amendment.
+- [Creative bible v0.3](docs/creative-bible.md) — governing editorial and artistic direction.
+- [Decision register](docs/decision-register.md) — nineteen workshop decisions and three post-workshop amendments.
 - [Antigravity preproduction and proof-of-concept brief](docs/antigravity-preproduction.md) — governing scope and review gates.
 - [Initial concept](docs/concept.md) — archival record of the original, pre-workshop proposal.
 - [Agent operating instructions](AGENTS.md) — scope and authorization boundaries.
